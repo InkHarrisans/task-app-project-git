@@ -34,7 +34,7 @@ function renderList() {
 
     const detailsEl = document.createElement("details");
     const summaryEl = document.createElement("summary");
-    summaryEl.innerText = `${taskItem.title} (Created: ${taskItem.date})`;
+    summaryEl.innerText = `${taskItem.title} (Due: ${taskItem.date})`;
     detailsEl.appendChild(summaryEl);
 
     const desc = document.createElement("p");
